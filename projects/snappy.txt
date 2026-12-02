@@ -1,0 +1,12 @@
+<main>snappy</main>
+<text>Lightweight macOS menu bar app that brings an iPadOS-style magnetic cursor to the Mac. Gently pulls toward buttons, tabs, and links when aiming and releases instantly the moment you move away.</text>
+<tag>swift</tag>
+<tag>macos</tag>
+<tag>accessibility</tag>
+<tag>systems</tag>
+<status>shipped</status>
+<year>2026</year>
+<featured>false</featured>
+<image>projects/assets/snappy.png</image>
+<link>github | https://github.com/LaxExe/Snappy</link>
+<link>website | https://laxexe.github.io/Snappy/</link>

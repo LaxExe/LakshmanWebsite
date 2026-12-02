@@ -4,6 +4,7 @@ swipe-markets.txt
 ledger-service.txt
 hireme.txt
 highlights.txt
+snappy.txt
 study-streak-tracker.txt
 voice-browser.txt
 service-chat-agent.txt
